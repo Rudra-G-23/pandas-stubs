@@ -691,7 +691,7 @@ class Index(IndexOpsMixin[S1], ElementOpsMixin[S1]):
     @overload  # type: ignore[override]
     @override
     def __le__(  # pyrefly: ignore[bad-override]
-        self: Index[float],
+        self: Index[int] | Index[float],
         other: _FloatIndexOrderingOperand,
         /,
     ) -> np_1darray_bool: ...
@@ -702,7 +702,7 @@ class Index(IndexOpsMixin[S1], ElementOpsMixin[S1]):
     @overload  # type: ignore[override]
     @override
     def __ge__(  # pyrefly: ignore[bad-override]
-        self: Index[float],
+        self: Index[int] | Index[float],
         other: _FloatIndexOrderingOperand,
         /,
     ) -> np_1darray_bool: ...
@@ -713,7 +713,7 @@ class Index(IndexOpsMixin[S1], ElementOpsMixin[S1]):
     @overload  # type: ignore[override]
     @override
     def __lt__(  # pyrefly: ignore[bad-override]
-        self: Index[float],
+        self: Index[int] | Index[float],
         other: _FloatIndexOrderingOperand,
         /,
     ) -> np_1darray_bool: ...
@@ -724,7 +724,7 @@ class Index(IndexOpsMixin[S1], ElementOpsMixin[S1]):
     @overload  # type: ignore[override]
     @override
     def __gt__(  # pyrefly: ignore[bad-override]
-        self: Index[float],
+        self: Index[int] | Index[float],
         other: _FloatIndexOrderingOperand,
         /,
     ) -> np_1darray_bool: ...
